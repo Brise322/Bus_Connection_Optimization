@@ -1,0 +1,17 @@
+{
+  "generation_time": "2025-06-17 12:57:01",
+  "total_passengers": 65000,
+  "time_window": 120,
+  "num_stations": 15,
+  "num_routes": 8,
+  "num_vehicles": 45,
+  "data_files": [
+    "passenger_flow.csv",
+    "od_matrix.csv",
+    "ic_card_data.csv",
+    "gps_trajectory.csv",
+    "station_info.csv",
+    "route_info.csv",
+    "passenger_survey.csv"
+  ]
+}
